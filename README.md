@@ -52,9 +52,9 @@ I run HR operations end to end: the **employee lifecycle**, **government platfor
 
 ![Jisr HR](https://img.shields.io/badge/Jisr%20HR-a8487f?style=for-the-badge) ![Odoo ERP](https://img.shields.io/badge/Odoo%20ERP-a8487f?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-a8487f?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-a8487f?style=for-the-badge) ![Word](https://img.shields.io/badge/Word-a8487f?style=for-the-badge) ![PowerPoint](https://img.shields.io/badge/PowerPoint-a8487f?style=for-the-badge)
 
-## 📊 Project
+## 📊 Achievements
 
-[**HR Dashboard**](https://oojoo60-star.github.io/dashboard.html): Saudization, turnover and iqama expiry, built on sample data.
+[**My achievements dashboard, 2024 – 2027**](https://oojoo60-star.github.io/dashboard.html)
 
 ## 📜 Certifications
 

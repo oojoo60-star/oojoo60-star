@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ghufran Abdulqader Raffah - HR Operations and Administrative Affairs Specialist">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1640"/><stop offset=".55" stop-color="#4c3a9e"/><stop offset="1" stop-color="#a8487f"/></linearGradient></defs>
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#fff}.f{animation:f 7s ease-in-out infinite}.f2{animation:f 9s ease-in-out -3s infinite}@keyframes f{50%{transform:translateY(-14px)}}.u{animation:u 1s ease-out both}@keyframes u{from{opacity:0;transform:translateY(16px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="320" rx="20" fill="url(#g)"/>
+<g stroke="#fff" stroke-opacity=".18" fill="#fff" fill-opacity=".35">
+<g class="f"><path fill="none" d="M960 60L1060 110L1010 200L1120 240L1150 90L1060 110"/><circle cx="960" cy="60" r="5"/><circle cx="1060" cy="110" r="8"/><circle cx="1010" cy="200" r="5"/><circle cx="1120" cy="240" r="6"/><circle cx="1150" cy="90" r="4"/></g>
+<g class="f2"><path fill="none" d="M880 250L940 170L1010 200M940 170L960 60"/><circle cx="880" cy="250" r="4"/><circle cx="940" cy="170" r="6"/></g></g>
+<g class="u"><text x="70" y="120" font-size="52" font-weight="700">Ghufran Abdulqader Raffah</text>
+<text x="72" y="172" font-size="27" fill-opacity=".95">HR Operations &amp; Administrative Affairs Specialist</text>
+<rect x="72" y="200" width="90" height="4" rx="2" fill="#f29ac4"/>
+<text x="72" y="248" font-size="21" fill-opacity=".85">People · Compliance · Technology  |  Madinah, Saudi Arabia</text></g>
+</svg>

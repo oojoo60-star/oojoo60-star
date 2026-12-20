@@ -1,10 +1,15 @@
 <p align="center"><img src="banner.svg" alt="Ghufran Raffah, HR Operations and Administrative Affairs Specialist" width="100%"></p>
 
 <p align="center">
+<a href="https://oojoo60-star.github.io/ar.html">العربية</a>
+</p>
+
+<p align="center">
 <a href="https://oojoo60-star.github.io"><img src="https://img.shields.io/badge/Portfolio-6d5bd0?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/ghufran-raffah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:ghoffran6raffah@gmail.com"><img src="https://img.shields.io/badge/Email-c0568f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://oojoo60-star.github.io/Ghufran_Raffah_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-2d2a3e?style=for-the-badge" alt="Download CV"></a>
+<a href="https://oojoo60-star.github.io/Ghufran_Raffah_CV_EN.pdf"><img src="https://img.shields.io/badge/CV_English-2d2a3e?style=for-the-badge" alt="CV English"></a>
+<a href="https://oojoo60-star.github.io/Ghufran_Raffah_CV_AR.pdf"><img src="https://img.shields.io/badge/السيرة_الذاتية-2d2a3e?style=for-the-badge" alt="CV Arabic"></a>
 </p>
 
 ## 👩‍💼 About me
@@ -14,6 +19,16 @@ I run HR operations end to end: the **employee lifecycle**, **government platfor
 | 🗓️ Experience | 💼 Roles | 📜 Certificates | 🎓 Degree |
 |:---:|:---:|:---:|:---:|
 | **2.5+ years** | **3** | **12** | **B.IT Cybersecurity** |
+
+## 🏆 Key achievements
+
+| 👥 Employees | 🏢 Branches | 📝 Contracts updated | 🤝 Hires in 2026 |
+|:---:|:---:|:---:|:---:|
+| **600+** | **63** (58 KSA · 5 UAE) | **600+** | **300+** |
+
+- Raised Saudization rates in IT and accounting roles
+- Restructured salaries and aligned contracts with GOSI records for a 150–200 employee company
+- Delivered HR services to 10+ cafés
 
 ## 🚀 What I deliver
 
